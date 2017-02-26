@@ -1,3 +1,5 @@
 [Object: starcam](https://github.com/bradsease/test2/wiki/Object:-starcam)
-* [.__init__](https://github.com/bradsease/test2/wiki/starcam.__init__)
+* [.\_\_init__](https://github.com/bradsease/test2/wiki/starcam.__init__)
 * [.set](https://github.com/bradsease/test2/wiki/starcam.set)
+* [.setpsf](https://github.com/bradsease/test2/wiki/starcam.setpsf)
+* [.setcat](https://github.com/bradsease/test2/wiki/starcam.setcat)
