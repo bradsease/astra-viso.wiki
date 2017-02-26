@@ -20,7 +20,7 @@
 * [.selectbrighter](https://github.com/bradsease/test2/wiki/starmap.selectbrighter)
 * [.selectdimmer](https://github.com/bradsease/test2/wiki/starmap.selectdimmer)
 * [.selectrange](https://github.com/bradsease/test2/wiki/starmap.selectrange)
-* [.selectdownsample](https://github.com/bradsease/test2/wiki/starmap.downsample)
+* [.downsample](https://github.com/bradsease/test2/wiki/starmap.downsample)
 * [.downselect](https://github.com/bradsease/test2/wiki/starmap.downselect)
 * [.viewfield](https://github.com/bradsease/test2/wiki/starmap.viewfield)
 * [.viewregion](https://github.com/bradsease/test2/wiki/starmap.viewregion)
