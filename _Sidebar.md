@@ -29,3 +29,5 @@
 
 
 **[Object: worldobject](https://github.com/bradsease/test2/wiki/Object:-worldobject)**
+
+* [.\_\_init__](https://github.com/bradsease/test2/wiki/worldobject.__init__)
