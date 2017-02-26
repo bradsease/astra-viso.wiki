@@ -9,8 +9,8 @@ setpsf
 setcat
 body2plane
 plane2body
-integ
+integrate
 snap
 defocus
-noise
+addnoise
 ```
