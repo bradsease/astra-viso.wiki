@@ -1,4 +1,3 @@
-# starcam.body2plane
 
 
 ## Pinhole Model
