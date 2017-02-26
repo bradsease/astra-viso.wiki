@@ -1,6 +1,3 @@
-
-***
-
 [Object: starcam](https://github.com/bradsease/test2/wiki/Object:-starcam)
 
 * [.\_\_init__](https://github.com/bradsease/test2/wiki/starcam.__init__)
@@ -9,3 +6,7 @@
 * [.setcat](https://github.com/bradsease/test2/wiki/starcam.setcat)
 * [.body2plane](https://github.com/bradsease/test2/wiki/starcam.body2plane)
 * [.plane2body](https://github.com/bradsease/test2/wiki/starcam.plane2body)
+* [.integrate](https://github.com/bradsease/test2/wiki/starcam.integrate)
+* [.snap](https://github.com/bradsease/test2/wiki/starcam.snap)
+* [.defocus](https://github.com/bradsease/test2/wiki/starcam.defocus)
+* [.addnoise](https://github.com/bradsease/test2/wiki/starcam.addnoise)
