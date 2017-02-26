@@ -26,3 +26,6 @@
 * [.downselect](https://github.com/bradsease/test2/wiki/starmap.downselect)
 * [.viewfield](https://github.com/bradsease/test2/wiki/starmap.viewfield)
 * [.viewregion](https://github.com/bradsease/test2/wiki/starmap.viewregion)
+
+
+**[Object: worldobject](https://github.com/bradsease/test2/wiki/Object:-worldobject)**
